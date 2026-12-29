@@ -1,4 +1,5 @@
-# 雨课堂刷课助手（原版仓库https://github.com/Niuwh/yuketang-jiaoben）
+# 雨课堂刷课助手
+# 原版仓库  https://github.com/Niuwh/yuketang-jiaoben
 
 ## 相比原脚本：
 
